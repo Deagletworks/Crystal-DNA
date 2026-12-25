@@ -1,3 +1,6 @@
+<img width="1493" height="640" alt="Gemini_Generated_Image (5)" src="https://github.com/user-attachments/assets/443dceda-5887-4647-b8dd-4519891a95db" />
+
+
 # Crystal-DNA: Non-Von Neumann Geometric Processing Unit & Bio-Silicon Hybrid Architecture
 
 **Technical Whitepaper on OS-Less Geometric Computing and Ethical LSI-Medical Systems**
