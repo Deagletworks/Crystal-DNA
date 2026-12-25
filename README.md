@@ -20,6 +20,7 @@
 ---
 
 ## 🛡️ Core Principles & Mandatory Safety Governance / 基本理念と厳守規定
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c561b374-8adf-4415-88e6-ed7a99f4cda9" />
 
 ### 1. Open Sharing Philosophy (人類共有・パブリックドメイン理念)
 This project (Deagletworks / Crystal-DNA) is not intended for corporate monopoly, state control, or licensing fee extraction. Just as the Linux kernel established a foundational public infrastructure for modern computing, the conceptual framework and medical vision of Crystal-DNA are openly shared as a common asset for humanity.
