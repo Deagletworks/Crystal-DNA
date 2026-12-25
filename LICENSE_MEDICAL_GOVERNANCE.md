@@ -3,6 +3,7 @@
 **Crystal-DNA パブリックドメイン理念および正規医療機関限定運用・倫理ガバナンス規定**
 
 Copyright (c) 2026 Deagletworks (Isao Akima).
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/54a3e518-09e7-4555-974f-325714ebd740" />
 
 ---
 
