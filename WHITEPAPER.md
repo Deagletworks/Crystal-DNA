@@ -1,3 +1,6 @@
+<img width="1493" height="640" alt="Gemini_Generated_Image (5)" src="https://github.com/user-attachments/assets/dcec849c-f810-4dc2-b920-845db3db8af5" />
+
+
 # Crystal-DNA: Non-Von Neumann Geometric Processing Unit & Bio-Silicon Hybrid Architecture
 
 **Crystal-DNA（非フォンノイマン型 幾何学演算処理装置および 生体・シリコン融合医療アーキテクチャ）技術ホワイトペーパー**
