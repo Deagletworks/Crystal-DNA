@@ -31,6 +31,7 @@ Crystal-DNAを用いたあらゆる生体適用・施術・臨床運用は、正
 ---
 
 ## 2. Application Pillar I: Epigenetic Cellular Fate Control (iPS / Direct Reprogramming)
+<img width="1344" height="756" alt="Gemini_Generated_Image_b6ea5033ef34cd89" src="https://github.com/user-attachments/assets/e52ac5e5-6a0e-4149-bfbb-1560d4d26497" />
 
 再生医療および創薬領域において、ウイルスベクターや転写因子（c-Myc等）の過剰発現によるゲノム損傷・腫瘍化リスクを完全に排除する「ケミカル・リプログラミング（CiPS）」の最適介入プロトコル導出エンジンです。
 
