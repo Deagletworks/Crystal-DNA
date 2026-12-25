@@ -240,6 +240,7 @@ Direct physical-layer integration of biological neural networks with non-von Neu
 ---
 
 ## **📊 Technical Specifications & Feature Matrix**
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/506197ea-e80b-40b1-ab75-3ba609a0232d" />
 
 | Domain | Target Patent | Primary Hardware Core | Biological / Medical Interface | Fail-Safe & Safety Mechanism | Primary Clinical Use Cases |
 | :---- | :---- | :---- | :---- | :---- | :---- |
