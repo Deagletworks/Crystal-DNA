@@ -49,6 +49,7 @@ In regenerative medicine and drug discovery, Crystal-DNA serves as an optimal in
 ---
 
 ## 3. Application Pillar II: Neuro-Cyborg Intelligence Restoration (Overcoming Dementia)
+<img width="1344" height="756" alt="Gemini_Generated_Image_70f480714170773e" src="https://github.com/user-attachments/assets/5d463171-05fa-4c09-b7c5-6c7145ef5b98" />
 
 Going beyond passive care monitoring or mere symptom delay, Crystal-DNA physically bridges and supplements neural circuits lost to dementia or aging using semiconductor QPU and non-volatile FeRAM resources ("Neuro-Cyborg Integration"), restoring working memory capacity, situational judgment, and cognitive processing speed to levels comparable to a healthy young adult.
 
