@@ -69,6 +69,7 @@ Going beyond passive care monitoring or mere symptom delay, Crystal-DNA physical
 ---
 
 ## 4. Hardware Safety & Biocompatibility Benchmarks
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/537147d9-9048-4144-a030-52a03abb44a1" />
 
 | Evaluation Metric | Crystal-DNA / Stent-BCI Spec | International Safety Limit | Engineering & Clinical Basis |
 | :--- | :--- | :--- | :--- |
