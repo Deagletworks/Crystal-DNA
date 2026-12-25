@@ -1,3 +1,6 @@
+<img width="1344" height="756" alt="Gemini_Generated_Image (1)" src="https://github.com/user-attachments/assets/c3bfcece-10ff-4f3f-ba10-549779e281af" />
+
+
 # Crystal-DNA
 生命の設計図（DNA）と水晶のような純粋・不変の物理演算結晶（Crystal-ARK / QPU-ARK）の融合を象徴する 「Crystal-DNA」 をメインブランドとして掲げ、悪意ある医療行為業者からの治験者人命保護のためのRTL暗号化ポリシー、および正規の国家医師免許保有者・認可医療看護施設限定運用の厳守規定をすべて反映しています。
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/394cda6e-74de-4a29-9323-37faf8bff48f" />
