@@ -1,5 +1,6 @@
 # Crystal-DNA
 生命の設計図（DNA）と水晶のような純粋・不変の物理演算結晶（Crystal-ARK / QPU-ARK）の融合を象徴する 「Crystal-DNA」 をメインブランドとして掲げ、悪意ある医療行為業者からの治験者人命保護のためのRTL暗号化ポリシー、および正規の国家医師免許保有者・認可医療看護施設限定運用の厳守規定をすべて反映しています。
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c18b48ca-e379-4a5d-bf76-fd84018b6b03" />
 
 # Crystal-DNA: Non-Von Neumann Geometric Processing Unit & Bio-Silicon Hybrid Architecture
 
@@ -45,6 +46,7 @@ This project (Deagletworks / Crystal-DNA) is not intended for corporate monopoly
 | :--- | :--- | :--- |
 | **Pillar I** | **Epigenetic Cellular Fate Control**<br>（iPS細胞・ダイレクト・リプログラミング） | Eliminates viral vectors and c-Myc tumorigenesis risks via 4-channel epigenetic quantization, hardware polytope boundary zero-masking (Safe CiPS Window), and hierarchical VCSEL optical geodesic scanning. |
 | **Pillar II** | **Neuro-Cyborg Intelligence Restoration**<br>（脳サイボーグ化による認知症克服） | Supplements an atrophied biological hippocampus with non-volatile FeRAM artificial memory and 40Hz gamma-wave VCSEL optical synchronization, restoring working memory and judgment in dementia patients to young adult levels with $< 10\text{ ns}$ (1-clock) physical freeze protection. |
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/0e8844e2-11ad-4df5-b018-d7f7f4a63707" />
 
 ---
 
