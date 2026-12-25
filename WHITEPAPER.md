@@ -17,6 +17,7 @@ Crystal-DNAを用いたあらゆる生体適用・施術・臨床運用は、正
 ---
 
 ## 1. Executive Summary / プロジェクト概要
+<img width="1344" height="756" alt="Gemini_Generated_Image_d05ce98b03f5249f" src="https://github.com/user-attachments/assets/850f4eb2-48eb-4028-8feb-c1b5fd49a804" />
 
 現代のコンピュータおよびAI基盤は、CPU/GPUと外部メモリ（HBM/DRAM）の間をデータが往復する「フォンノイマン・ボトルネック」と、汎用OS（Operating System）の脆弱性に起因するセキュリティリスク（TOCTOU攻撃、OS乗っ取り）という構造的限界に直面しています。
 
