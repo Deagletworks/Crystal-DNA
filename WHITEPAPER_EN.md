@@ -31,7 +31,8 @@ This whitepaper defines two transformative medical applications of Crystal-DNA w
 ---
 
 ## 2. Application Pillar I: Epigenetic Cellular Fate Control (iPS / Direct Reprogramming)
-<img width="1344" height="756" alt="Gemini_Generated_Image_b6ea5033ef34cd89" src="https://github.com/user-attachments/assets/df6fcfa9-af09-469e-b731-948f561246b7" />
+<img width="1344" height="756" alt="Gemini_Generated_Image_85d7bb6ca8cf3996" src="https://github.com/user-attachments/assets/ae6abf64-e21f-4687-ac89-f1cf06994257" />
+
 
 In regenerative medicine and drug discovery, Crystal-DNA serves as an optimal intervention protocol engine for Chemical Reprogramming (CiPS), completely eliminating the risks of genomic insertion and tumorigenesis associated with viral vectors or transcription factor overexpression (such as c-Myc).
 
