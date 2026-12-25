@@ -48,6 +48,7 @@ Crystal-DNAを用いたあらゆる生体適用・施術・臨床運用は、正
 ---
 
 ## 3. Application Pillar II: Neuro-Cyborg Intelligence Restoration (脳サイボーグ化による認知症克服)
+<img width="1344" height="756" alt="Gemini_Generated_Image_474113695372f619" src="https://github.com/user-attachments/assets/10c9a3a8-b7ed-492b-a80d-b471af903a53" />
 
 単なる見守りや進行抑制にとどまらず、認知症や加齢によって萎縮・脱落した生体脳の記憶・思考回路を、Crystal-DNAの半導体QPUと不揮発性FeRAMで物理的にハイブリッド補綴（脳サイボーグ化）し、現役青年と同等水準の作業記憶（ワーキングメモリ）と判断力を再建するシステムです。
 
