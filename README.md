@@ -20,7 +20,6 @@
 ---
 
 ## 🛡️ Core Principles & Mandatory Safety Governance / 基本理念と厳守規定
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c561b374-8adf-4415-88e6-ed7a99f4cda9" />
 
 ### 1. Open Sharing Philosophy (人類共有・パブリックドメイン理念)
 This project (Deagletworks / Crystal-DNA) is not intended for corporate monopoly, state control, or licensing fee extraction. Just as the Linux kernel established a foundational public infrastructure for modern computing, the conceptual framework and medical vision of Crystal-DNA are openly shared as a common asset for humanity.
@@ -37,6 +36,7 @@ This project (Deagletworks / Crystal-DNA) is not intended for corporate monopoly
 > **STRICT COMPLIANCE REQUIREMENT:**
 > Any biological application, implantation, clinical trial, or therapeutic operation utilizing Crystal-DNA MUST be performed exclusively under the direct supervision and responsibility of a physician holding a valid national medical license, or under the formal governance of a legally accredited medical or nursing care facility.
 >
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c561b374-8adf-4415-88e6-ed7a99f4cda9" />
 > Crystal-DNAを用いたあらゆる生体適用・施術・臨床運用は、正規の国家医師免許を有する医師の直接の指示・監督、または法令に基づき認可された正規の医療・看護施設の厳格な管理責任の下でのみ利用されることを厳守事項とします。
 
 ---
