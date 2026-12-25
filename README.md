@@ -1,6 +1,7 @@
 # Crystal-DNA
 生命の設計図（DNA）と水晶のような純粋・不変の物理演算結晶（Crystal-ARK / QPU-ARK）の融合を象徴する 「Crystal-DNA」 をメインブランドとして掲げ、悪意ある医療行為業者からの治験者人命保護のためのRTL暗号化ポリシー、および正規の国家医師免許保有者・認可医療看護施設限定運用の厳守規定をすべて反映しています。
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c18b48ca-e379-4a5d-bf76-fd84018b6b03" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/394cda6e-74de-4a29-9323-37faf8bff48f" />
+
 
 # Crystal-DNA: Non-Von Neumann Geometric Processing Unit & Bio-Silicon Hybrid Architecture
 
