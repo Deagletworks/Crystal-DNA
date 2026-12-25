@@ -17,6 +17,7 @@ Any biological application, implantation, clinical trial, or therapeutic operati
 ---
 
 ## 1. Executive Summary
+<img width="1344" height="756" alt="Gemini_Generated_Image_e32309e1630fcf80" src="https://github.com/user-attachments/assets/c630f1eb-0bca-46c0-851e-7e352f59050f" />
 
 Modern computing and AI infrastructures face fundamental structural bottlenecks: the "Von Neumann bottleneck" caused by continuous data transfer between processors (CPU/GPU) and external memory (HBM/DRAM), and severe cybersecurity vulnerabilities (such as TOCTOU attacks and OS hijacking) inherent to general-purpose Operating Systems (OS).
 
