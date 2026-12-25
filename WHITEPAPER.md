@@ -68,6 +68,7 @@ Crystal-DNAを用いたあらゆる生体適用・施術・臨床運用は、正
 ---
 
 ## 4. Hardware Safety & Biocompatibility Benchmarks (生体・物理安全基準)
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/b0224f2c-cd95-4349-811a-026803f78149" />
 
 | 評価項目 | Crystal-DNA / Stent-BCI 設計値 | 国際安全基準上限 | 備考 |
 | :--- | :--- | :--- | :--- |
