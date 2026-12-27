@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25686254.svg)](https://doi.org/10.5281/zenodo.25686254)
+
 <img width="1344" height="756" alt="Gemini_Generated_Image (1)" src="https://github.com/user-attachments/assets/19203c27-5c30-4996-82d8-669db7496ed1" />
 
 
